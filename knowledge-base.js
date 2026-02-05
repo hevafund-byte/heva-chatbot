@@ -41,7 +41,7 @@ const hevaKnowledge = {
             title: "General Eligibility for Sanara Grants",
             criteria: [
                 "Age 18-35 years (16-40 for refugees and persons with disabilities)",
-                "Based in Kenya",
+                "Based in Kenya and is a Citizen of Kenya",
                 "Graduated from a Sanara skilling partner",
                 "Alignment with creative value chains (Fashion, Film/Content, Performing Arts)"
             ]
@@ -508,4 +508,5 @@ if (typeof module !== 'undefined' && module.exports) {
         formatContactResponse,
         formatValueChainsResponse
     };
+
 }
